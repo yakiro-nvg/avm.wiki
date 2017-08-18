@@ -67,3 +67,7 @@ function greeting(name)
     ret
 end
 ```
+
+## References
+
+- [No frills introduction to Lua.](http://luaforge.net/docman/83/98/ANoFrillsIntroToLua51VMInstructions.pdf)
