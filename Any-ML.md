@@ -26,10 +26,10 @@ values from the instruction, 24-bits index is *enough*, is it?.
 
 A simple *hello world* program:
 
-```lua
+```
 module hello
 
-function greeting(@arg1)
+proto greeting(@arg1)
     .import    io.println
     .import    string.concat
     .const     "hello "
@@ -54,10 +54,10 @@ but also easier to understands even without any comment. While at the same time 
 remains low-level, which produces the same bytecode as using pseudo-code or `aasm_t`
 library.
 
-```lua
+```
 module hello
 
-function greeting(name)
+proto greeting(name)
     imp io.println
     imp string.concat
     llv name
@@ -70,14 +70,15 @@ end
 
 Nested prototype:
 
-```lua
+```
 module hello
 
-function greeting(name)
-    function hello()
+proto greeting(name)
+    proto hello()
         ldk "hello "
         ret
     end
+
     imp io.println
     imp string.concat
     llv name
