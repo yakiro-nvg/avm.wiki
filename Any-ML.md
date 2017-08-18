@@ -30,16 +30,16 @@ A simple *hello world* program:
 module hello
 
 proto greeting(@arg1)
-    .import    io.println
-    .import    string.concat
-    .const     "hello "
+   .import io.println
+   .import string.concat
+   .const  "hello "
 
-    imp  0  -- io.println
-    imp  1  -- string.concat
-    llv -1  -- @arg1
-    ldk  0  -- "hello "
-    ivk  2  -- string.concat("hello ", @arg1)
-    ivk  1  -- io.println("hello @arg1")
+    imp  0 -- io.println
+    imp  1 -- string.concat
+    llv -1 -- @arg1
+    ldk  0 -- "hello "
+    ivk  2 -- string.concat("hello ", @arg1)
+    ivk  1 -- io.println("hello @arg1")
     ret
 end
 ```
