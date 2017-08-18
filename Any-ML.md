@@ -1,4 +1,4 @@
-# Any Machine Language
+## Any Machine Language
 
 The `AVM` is a stack machine that relies on a load-time-efficient binary format
 called `AVM-chunk`, or `chunk` for short. The bytecode `chunk` is self-contained,
@@ -10,7 +10,7 @@ easy to work with cause you need to manually manage a lot of low-level things.
 The `Any-ML` or `AML` is a machine language which sits just above of `AVM-chunk`,
 that targets to lower the curve to works on `AVM`.
 
-## The prototype
+### The prototype
 
 Module, function, and nested-function in `AVM` sharing the same data structure,
 which is called `prototype`. We will not go to details here cause that already a 
@@ -22,7 +22,7 @@ big integer, real value, long string etc. Therefore, instead of dynamically size
 instruction, we move these values to a `pool` and using an index referring to that 
 values from the instruction, 24-bits index is *enough*, is it?.
 
-## Pseudo bytecode chunk
+### Pseudo bytecode chunk
 
 A simple *hello world* program:
 
@@ -44,7 +44,7 @@ proto greeting(@arg1)
 end
 ```
 
-## Our machine language
+### Our machine language
 
 As you see from `pseudo-code` above, we need to manually manage the `pools`, allocate
 and remember the index by our-self. That is already over simpler example, cause in
@@ -90,6 +90,6 @@ proto greeting(name)
 end
 ```
 
-## References
+### References
 
 - [No frills introduction to Lua.](http://luaforge.net/docman/83/98/ANoFrillsIntroToLua51VMInstructions.pdf)
