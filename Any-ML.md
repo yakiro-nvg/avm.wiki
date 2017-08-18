@@ -58,12 +58,33 @@ library.
 module hello
 
 function greeting(name)
-    imp  io.println
-    imp  string.concat
-    llv  name
-    ldk  "hello "
-    ivk  2
-    ivk  1
+    imp io.println
+    imp string.concat
+    llv name
+    ldk "hello "
+    ivk 2
+    ivk 1
+    ret
+end
+```
+
+Nested prototype:
+
+```lua
+module hello
+
+function greeting(name)
+    function hello()
+        ldk "hello "
+        ret
+    end
+    imp io.println
+    imp string.concat
+    llv name
+    cls hello
+    ivk 0
+    ivk 2
+    ivk 1
     ret
 end
 ```
