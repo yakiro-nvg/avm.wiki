@@ -29,7 +29,7 @@ A simple *hello world* program:
 ```
 module hello
 
-proto greeting(@arg1)
+def greeting(@arg1)
    .import io.println
    .import string.concat
    .const  "hello "
@@ -57,7 +57,7 @@ at the same time it remains low-level, which produces the same bytecode as using
 ```
 module hello
 
-proto greeting(name)
+def greeting(name)
     imp io.println
     imp string.concat
     llv name
@@ -73,7 +73,7 @@ Nested prototype:
 ```
 module hello
 
-proto greeting(name)
+def greeting(name)
     proto hello()
         ldk "hello "
         ret
