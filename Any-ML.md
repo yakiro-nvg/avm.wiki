@@ -15,11 +15,11 @@ that targets to lower the curve to works on `AVM`.
 Module, function, and nested-function in `AVM` sharing the same data structure,
 which is called `prototype`. We will not go to details here cause that already a 
 little bit low-level. At this moment, what we need to know about `prototype` is
-that just consist of compile time value pools and instruction. The reason behinds
-these pools is very simple too. Technically, instruction size is fixed 32-bits,
+that just consist of compile time value `pools` and instruction. The reason behinds
+these `pools` is very simple too. Technically, instruction size is fixed 32-bits,
 minus opcode so we only have 24-bits for operands, that won't fit for things like
 big integer, real value, long string etc. Therefore, instead of dynamically sized
-instruction, we move these values to a pool and using an index referring to that 
+instruction, we move these values to a `pool` and using an index referring to that 
 values from the instruction, 24-bits index is *enough*, is it?.
 
 ## Pseudo bytecode chunk
@@ -46,13 +46,13 @@ end
 
 ## Our machine language
 
-As you see from pseudo-code above, we need to manually manage the pools, allocate
-and remember the index by our-self. That already over simpler example cause in the
-real world we need to manage "string" index to, that is another level of indirect.
-That why needs `AML`, which is still low-level but smarter. That isn't only shorter,
-but also easier to understands even without any comment. While at the same time it
-remains low-level, which produces the same bytecode as using pseudo-code or `aasm_t`
-library.
+As you see from `pseudo-code` above, we need to manually manage the `pools`, allocate
+and remember the index by our-self. That is already over simpler example, cause in
+the real world we need to manage "string" index too, that introduces another level
+of indirection. That why needs `AML`, which is still low-level but smarter. That 
+wasn't only shorter, but also easier to understands even without any comment. While 
+at the same time it remains low-level, which produces the same bytecode as using 
+`pseudo-code` or `aasm_t` library.
 
 ```
 module hello
