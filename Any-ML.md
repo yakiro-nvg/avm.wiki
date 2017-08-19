@@ -49,7 +49,7 @@ end
 As you see from `pseudo-code` above, we need to manually manage the `pools`, allocate
 and remember the index by our-self. That is already over simpler example, cause in
 the real world we need to manage "string" index too, that introduces another level
-of indirection. That why we needs `AML`, which is still low-level but smarter. That 
+of indirection. That why we need `AML`, which is still low-level but smarter. That 
 wasn't only shorter, but also easier to understands even without any comment. While 
 at the same time it remains low-level, which produces the same bytecode as using 
 `pseudo-code` or `aasm_t` library.
