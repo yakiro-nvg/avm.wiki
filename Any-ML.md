@@ -20,7 +20,7 @@ these `pools` is very simple too. Technically, instruction size is fixed 32-bits
 minus opcode so we only have 24-bits for operands, that won't fit for things like
 big integer, real value, long string etc. Therefore, instead of dynamically sized
 instruction, we move these values to a `pool` and using an index referring to that 
-values from the instruction, 24-bits index is *enough*, is it?.
+values from the instruction, 24-bits index is *enough*, is it?
 
 ### Pseudo bytecode chunk
 
